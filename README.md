@@ -20,3 +20,45 @@ data/J2.json ──► Interface Streamlit ──► Modèle & Solveur OR-Tools 
                         │ (KPIs, Gantt, Deltas)     ▼
                         └──────── Orchestrateur LangGraph + Outils
                                   + LLM local Ollama (qwen2.5:1.5b-instruct)
+```
+
+---
+
+## 🚀 Installation & Lancement
+
+### 1. Cloner le dépôt
+
+```bash
+git clone https://github.com/kuromiav02/agent-ordonnancement-jssp.git
+cd agent-ordonnancement-jssp
+```
+
+### 2. Créer un environnement virtuel (recommandé)
+
+```bash
+python -m venv .venv
+source .venv/bin/activate   # Linux / macOS
+# .venv\Scripts\Activate.ps1  # Windows (PowerShell)
+```
+
+### 3. Installer les dépendances
+
+```bash
+pip install --upgrade pip
+pip install -r requirements.txt
+```
+
+### 4. Lancer Ollama et récupérer le modèle local
+
+```bash
+ollama pull qwen2.5:1.5b-instruct
+ollama serve
+```
+
+### 5. Lancer l'application Streamlit
+
+```bash
+streamlit run src/ui/app.py
+```
+
+L'application s'ouvre alors dans ton navigateur à l'adresse : `http://localhost:8501`.
